@@ -85,110 +85,74 @@ This Wiki will distinguish between:
 This gives users a clearer view of the project’s progress without presenting future plans as completed products.
 
 ---
+https://github.com/blackvault-opps/Vault-Coin-VLT-project.wiki.git
+## Phase 2 Repository Additions
 
-## Vault Coin
 
-**Vault Coin (VLT)** is an owner-managed ERC-20 token being developed for the BlackVault Public Network.
+Vault Coin Security and Testing
 
-Its approved foundation includes:
+BlackVault Public Network™ edited this page now · [1 revision](https://github.com/blackvault-opps/Vault-Coin-VLT-project/wiki/Vault-Coin-Security-and-Testing/_history)
 
-* **Name:** Vault Coin
-* **Symbol:** VLT
-* **Decimals:** 18
-* **Initial supply:** 100,000,000 VLT
-* **Lifetime issuance ceiling:** 420,000,000 VLT
-* Standard ERC-20 transfers and approvals
-* Holder-controlled burning
-* An upgradeable architecture intended to support future development
+[Vault Coin Security and Testing](https://github.com/blackvault-opps/Vault-Coin-VLT-project/wiki/Vault-Coin-Security-and-Testing)
+Vault Coin Security and Testing
 
-The lifetime issuance ceiling counts all VLT ever minted. Burning tokens reduces the circulating supply but does not restore previously used minting capacity.
+[svg](https://github.com/blackvault-opps/Vault-Coin-VLT-project/wiki/Vault-Coin-Security-and-Testing#vault-coin-security-and-testing)
 
-VLT uses an owner-managed model with administrative and upgrade capabilities. These controls, their limitations and the intended ownership structure will be explained on the dedicated Vault Coin pages.
+Phase 2 Repository Additions
 
-[[Explore Vault Coin|Vault Coin Overview]]
+[svg](https://github.com/blackvault-opps/Vault-Coin-VLT-project/wiki/Vault-Coin-Security-and-Testing#phase-2-repository-additions)
 
----
+The following files support Vault Coin’s Sepolia preflight process:
 
-## SafeVault
+script/DeployVaultCoinSepolia.s.sol — Sepolia-gated deployment rehearsal entry point
+script/SepoliaPreflight.s.sol — read-only Sepolia Safe checks
+test/SepoliaPreflight.t.sol — Sepolia chain, Safe-owner and threshold validation tests
+docs/SEPOLIA_PREFLIGHT_REPORT.md — completed repository-validation record; live Sepolia fields remain pending
 
-**SafeVault** is the planned wallet and asset-management experience for the BlackVault ecosystem.
+These additions provide the repository framework for validating the target network, intended owner Safe and deployment configuration before any blockchain transaction is signed or broadcast.
 
-Its direction is centered on giving users a more organized place to:
+Repository validation is complete. Live Sepolia Safe verification and the no-broadcast Sepolia fork simulation remain pending.
 
-* Connect through their own wallet
-* View supported digital assets
-* Manage Vault Coin and other supported assets
-* Follow relevant network developments
-* Discover future BlackVault features and opportunities
-* Access supported membership or participation experiences as they become available
+Current Deployment Status
 
-SafeVault is a separate development from the Vault Coin smart contract. It does not automatically gain authority over VLT simply because the two projects are part of the same ecosystem.
+[svg](https://github.com/blackvault-opps/Vault-Coin-VLT-project/wiki/Vault-Coin-Security-and-Testing#current-deployment-status)
 
-Its final features will be documented as the design is confirmed and working versions become available.
+Vault Coin remains in pre-deployment review and has not been deployed.
 
-[[Explore SafeVault|SafeVault Overview]]
+No verified VLT proxy address, implementation address or deployment transaction is currently recorded.
 
----
+svg Add a custom footer
 
-## How the Pieces Fit Together
+svgPages 2
 
-Vault Coin provides the token foundation.
+svg
 
-SafeVault is intended to provide a user-facing asset experience.
+[Vault Coin (VLT) — Current Project Build Brief](https://github.com/blackvault-opps/Vault-Coin-VLT-project/wiki/Vault-Coin-(VLT)-%E2%80%94-Current-Project-Build-Brief)
 
-The BlackVault Public Network provides the broader environment in which projects, participation and future services can develop.
+svg
 
-Together, they support a simple direction:
+[Vault Coin Security and Testing](https://github.com/blackvault-opps/Vault-Coin-VLT-project/wiki/Vault-Coin-Security-and-Testing)
 
-> Build the token, the experience and the network with a shared purpose from the beginning.
+[Vault Coin Security and Testing](https://github.com/blackvault-opps/Vault-Coin-VLT-project/wiki/Vault-Coin-Security-and-Testing#vault-coin-security-and-testing)
+[Phase 2 Repository Additions](https://github.com/blackvault-opps/Vault-Coin-VLT-project/wiki/Vault-Coin-Security-and-Testing#phase-2-repository-additions)
+[Current Deployment Status](https://github.com/blackvault-opps/Vault-Coin-VLT-project/wiki/Vault-Coin-Security-and-Testing#current-deployment-status)
 
-This does not mean every planned feature is available today. It means each development is being considered as part of the same long-term ecosystem rather than as an unrelated product.
+svg Add a custom sidebar
 
----
+Clone this wiki locally
 
-## Current Project Status
+[svg](https://github.com/)
 
-Vault Coin remains in **pre-deployment review**.
+Footer
 
-The Phase 2 source has been merged into the repository’s `main` branch. Its automated tests, invariant checks, upgrade tests and local deployment rehearsal have passed.
+svg© 2026 GitHub, Inc.
 
-However:
-
-* No VLT proxy has been deployed to a public blockchain
-* No VLT implementation address has been announced
-* No official VLT contract address currently exists
-* SafeVault remains in its design and development stage
-
-A source-code merge, successful test or deployment simulation is not a blockchain deployment.
-
-When an official deployment occurs, the verified network, contract address and deployment transaction will be published through the project’s official channels.
-
----
-
-## Explore the Wiki
-
-* [[Vault Coin Overview]]
-* [[SafeVault Overview]]
-* [[How Vault Coin and SafeVault Connect]]
-* [[The Vault Coin Journey]]
-* [[The SafeVault Journey]]
-* [[BlackVault Public Network]]
-* [[Membership and Rewards Vision]]
-* [[Development Updates]]
-* [[Frequently Asked Questions]]
-
-## Official Repository
-
-The current Vault Coin source code and technical documentation are available in the official repository:
-
-[[blackvault-opps/Vault-Coin-VLT-project](https://github.com/blackvault-opps/Vault-Coin-VLT-project)](https://github.com/blackvault-opps/Vault-Coin-VLT-project)
-
----
-
-## Looking Ahead
-
-BlackVault is being developed in stages, with each stage intended to add something useful to the wider experience.
-
-Vault Coin establishes the token foundation. SafeVault is intended to make that foundation more accessible. The BlackVault Public Network provides the space in which both can develop further.
-
-**One Network. One Token. Built with purpose.**
+Footer navigation
+[Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
+[Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
+[Security](https://github.com/security)
+[Status](https://www.githubstatus.com/)
+[Community](https://github.community/)
+[Docs](https://docs.github.com/)
+[Contact](https://support.github.com/?tags=dotcom-footer)
+Manage cookies
